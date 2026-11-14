@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-table: #286346;
+  --color-felt: #17452f;
+  --color-felt-dark: #123524;
+  --color-felt-shadow: #071e13;
+
+  --color-sage: #d8e5dc;
+  --color-ivory: #f4f1e8;
+  --color-muted: #a7c6b0;
+
+  --color-header: #0d2b1e;
+  --color-surface-hover: #214b36;
+  --color-border: #d8e5dc30;
+  --color-focus: #a5ddb6;
+
+  --color-stand: #3c8b5d;
+  --color-stand-hover: #4a9d6b;
+  --color-stand-border: #70b987;
+
+  --color-hit: #d8e5dc;
+  --color-hit-hover: #f4f1e8;
+  --color-hit-text: #123524;
+
+  --color-shoe-progress: #79b98c;
+  --color-shoe-track: #d8e5dc20;
+
+  --color-win: #8fd6a4;
+  --color-win-bg: #102f20;
+  --color-win-border: #5dad79;
+
+  --color-loss: #f09a9a;
+  --color-loss-bg: #351d20;
+  --color-loss-border: #a95359;
+
+  --color-push: #f0cc78;
+  --color-push-bg: #352d19;
+  --color-push-border: #a98a42;
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes fade-out {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../font/Inter-VariableFont_opsz\,wght.ttf");
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  @apply m-0 min-w-87 p-0 font-['Inter'] text-[#f4f4f4];
+}
+
+svg {
+  @apply shrink-0;
+}
+
+.table {
+  @apply relative m-[0_auto] h-screen w-full;
+}
